@@ -3,7 +3,7 @@
 The LLM Battleground is a functional framework designed to eliminate "Passive Opponent Syndrome" in AI interactions. By pitting Llama 3 (via Groq) against Gemini 2.0 (via Google GenAI), the script forces a high-stakes, zero-concession debate where agreement is programmatically prohibited.
 
 ## Why This Exists
-Most LLMs are fine-tuned for helpfulness, which often leads to "sycophancy"—the tendency to agree with the user or an opponent to avoid conflict. This script breaks that cycle using **Forced Contrarianism**. It creates a "Digital Viva" where every logic gap is exploited, and every bias is exposed. For researchers and power users, this is a stress-test for model reasoning under pressure.
+Most LLMs are fine-tuned for helpfulness, which often leads to "sycophancy" - the tendency to agree with the user or an opponent to avoid conflict. This script breaks that cycle using **Forced Contrarianism**. It creates a "Digital Viva" where every logic gap is exploited, and every bias is exposed. For researchers and power users, this is a stress-test for model reasoning under pressure.
 
 ## Turning AI "Flaws" into Features
 This tool is built for researchers who want to move past simple error mitigation. Instead of trying to fix bias and hallucination, this script weaponises them as **provocative frictions**. It forces the models to stop being "helpful" and start being difficult, which is essential for studying:
